@@ -11,7 +11,7 @@ export default function Home() {
 
         <div className="rounded-full bg-gradient-to-br from-[#E6CF8F] via-[#B8964A] to-[#8A6B2A] p-[3px]">
           <Image
-            src="/logo.JPG"
+            src="/logo.jpg"
             alt="Caftan Coquette"
             width={140}
             height={140}

@@ -17,7 +17,7 @@ export default function Header() {
       <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
         <Link href="/" className="flex items-center gap-3">
           <Image
-            src="/logo.JPG"
+            src="/logo.jpg"
             alt="Caftan Coquette"
             width={40}
             height={40}
