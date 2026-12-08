@@ -27,12 +27,12 @@ export const produits: Product[] = [
     slug: "caftan-elegance",
     nom: "Caftan L'élégance",
     categorie: "caftan",
-    prix: 18000,
-    prixPromo: 16000,
+    prix: 100316,
+    prixPromo: 3464464,
     description:
       "Caftan fluide à broderie perlée et ceinture assortie. Livraison dans les 58 wilayas.",
     couleurs: [
-      { nom: "Noir", hex: "#1c1a17" },
+      { nom: "Noir", hex: "#1c1a17", },
       { nom: "Marron", hex: "#5a2e1f" },
       { nom: "Bleu pétrole", hex: "#12607a" },
       { nom: "Aubergine", hex: "#3b1f5c" },
@@ -62,6 +62,9 @@ export const produits: Product[] = [
     categorie: "takchita",
     prix: 45000,
     description: "Takchita deux pièces, broderie main et ceinture dorée.",
-    couleurs: [{ nom: "Beige doré", hex: "#c9b48a" }],
+    couleurs: [
+      { nom: "Beige doré", hex: "#c9b48a" }
+
+    ],
   },
 ];

@@ -35,7 +35,7 @@ export default function RootLayout({
         <CartProvider>
           <Header />
           {children}
-          <footer className="mt-10 border-t border-[#B8964A]/30 py-8 text-center text-sm text-[#2A2418]/60">
+          <footer className="mt-10 border-t border-[#8A6B2A]/30 py-8 text-center text-sm text-[#2A2418]/60">
             Caftan Coquette
           </footer>
         </CartProvider>

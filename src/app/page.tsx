@@ -20,7 +20,7 @@ export default function Home() {
           />
         </div>
 
-        <h1 className="mt-8 [font-family:var(--font-display)] text-5xl font-medium tracking-wide sm:text-7xl">
+        <h1 className="mt-8 [font-family:var(--font-display)] text-5xl font-medium tracking-wide sm:text-7xl text-[#352910]">
           Caftan Coquette
         </h1>
         <div className="my-6 h-px w-24 bg-gradient-to-r from-transparent via-[#B8964A] to-transparent" />
